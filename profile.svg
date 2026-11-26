@@ -1,0 +1,129 @@
+<svg width="1000" height="820" viewBox="0 0 1000 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0d1117; }
+    .card { fill: #161b22; stroke: #30363d; stroke-width: 1.5; rx: 10; }
+    .subcard { fill: #0d1117; stroke: #30363d; stroke-width: 1; rx: 8; }
+    .title-white { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 800; }
+    .title-blue { fill: #2f81f7; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 800; }
+    .heading { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; }
+    .subhead { fill: #58a6ff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 600; }
+    .text { fill: #c9d1d9; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; }
+    .muted { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; }
+    .badge { fill: #1f242c; stroke: #30363d; stroke-width: 1; rx: 6; }
+  </style>
+
+  
+  <rect width="1000" height="820" class="bg" rx="12" />
+
+  
+  <rect x="20" y="20" width="960" height="125" class="card" />
+  <text x="55" y="95" font-size="54" class="title-white">Adiizz</text>
+  <text x="225" y="95" font-size="54" class="title-blue">HQ</text>
+  
+  <line x1="330" y1="42" x2="330" y2="122" stroke="#30363d" stroke-width="1.5" />
+  
+  <text x="355" y="70" font-size="26" class="title-white">Advay Bhatia</text>
+  <text x="355" y="94" font-size="14" class="text">Founder @ <tspan fill="#58a6ff" font-weight="bold">AdiizzHQ</tspan> • Coder &amp; B.Tech Undergrad</text>
+  <text x="355" y="114" font-size="12" class="muted">Building scalable software, AI automation &amp; digital products that solve real-world problems.</text>
+
+  
+  <rect x="20" y="158" width="960" height="44" class="card" />
+  <text x="45" y="185" class="text">✉️  advay.bhatia18@gmail.com</text>
+  <text x="295" y="185" class="text">📍  Delhi NCR, India</text>
+  <text x="475" y="185" class="text">💻  github.com/advaybhatia18</text>
+  <text x="720" y="185" class="text">🚀  AdiizzHQ (Personal Brand)</text>
+
+  
+  
+  <rect x="20" y="216" width="590" height="190" class="card" />
+  <text x="42" y="246" class="heading">👤  ABOUT ME</text>
+  <text x="42" y="272" class="text">2nd Year B.Tech Computer Engineering undergraduate at YMCA with a passion for</text>
+  <text x="42" y="290" class="text">building web applications, AI agents, and automation tools under <tspan fill="#58a6ff" font-weight="bold">AdiizzHQ</tspan>.</text>
+  
+  <text x="42" y="320" class="text">🎓  <tspan fill="#ffffff" font-weight="600">B.Tech Undergraduate @ J.C. Bose University (YMCA)</tspan></text>
+  <text x="42" y="342" class="text">💼  Founder &amp; Developer at <tspan fill="#58a6ff" font-weight="600">AdiizzHQ</tspan></text>
+  <text x="42" y="364" class="text">⚡  Focused on Full-Stack Development, AI Agents &amp; DSA</text>
+  <text x="42" y="386" class="text">🛠️  Always coding, shipping, and scaling real-world solutions</text>
+
+  
+  <rect x="20" y="420" width="590" height="185" class="card" />
+  <text x="42" y="450" class="heading">💼  EXPERIENCE</text>
+  
+  <text x="42" y="478" class="subhead">• Founder &amp; Developer — AdiizzHQ</text>
+  <text x="54" y="496" class="muted">2025 – Present</text>
+  <text x="54" y="518" class="text">▸ Building AI-driven B2B lead generation &amp; workflow automation systems</text>
+  <text x="54" y="538" class="text">▸ Developing custom web applications and digital solutions for clients</text>
+  <text x="54" y="558" class="text">▸ Handling end-to-end architecture, deployment, and product strategy</text>
+  <text x="54" y="578" class="text">▸ Focused on clean code, high performance, and business leverage</text>
+
+  
+  <rect x="20" y="619" width="590" height="181" class="card" />
+  <text x="42" y="648" class="heading">🚀  FEATURED PROJECTS</text>
+
+  
+  <rect x="38" y="662" width="175" height="122" class="subcard" />
+  <text x="50" y="685" class="subhead">ResQlink</text>
+  <text x="50" y="705" class="muted">Emergency response &amp;</text>
+  <text x="50" y="720" class="muted">quick connectivity web</text>
+  <text x="50" y="735" class="muted">application.</text>
+  <text x="50" y="768" fill="#58a6ff" font-size="11" font-family="sans-serif">HTML • CSS • JS</text>
+
+  
+  <rect x="227" y="662" width="175" height="122" class="subcard" />
+  <text x="239" y="685" class="subhead">B2B AI Engine</text>
+  <text x="239" y="705" class="muted">Automated prospecting</text>
+  <text x="239" y="720" class="muted">system powered by AI</text>
+  <text x="239" y="735" class="muted">agents &amp; workflows.</text>
+  <text x="239" y="768" fill="#58a6ff" font-size="11" font-family="sans-serif">Python • LLMs • APIs</text>
+
+  
+  <rect x="416" y="662" width="175" height="122" class="subcard" />
+  <text x="428" y="685" class="subhead">DSA &amp; CS Vault</text>
+  <text x="428" y="705" class="muted">Core implementations</text>
+  <text x="428" y="720" class="muted">of Trees, Graphs, AVL</text>
+  <text x="428" y="735" class="muted">&amp; sorting algorithms.</text>
+  <text x="428" y="768" fill="#58a6ff" font-size="11" font-family="sans-serif">C++ • Python • DSA</text>
+
+  
+  
+  <rect x="625" y="216" width="355" height="389" class="card" />
+  <text x="647" y="246" class="heading">&lt;/&gt;  TECH STACK</text>
+
+  <text x="647" y="274" class="subhead">Languages</text>
+  <rect x="647" y="284" width="72" height="28" class="badge" /><text x="665" y="302" class="text">C++</text>
+  <rect x="727" y="284" width="80" height="28" class="badge" /><text x="745" y="302" class="text">Python</text>
+  <rect x="815" y="284" width="95" height="28" class="badge" /><text x="830" y="302" class="text">JavaScript</text>
+  <rect x="647" y="320" width="75" height="28" class="badge" /><text x="665" y="338" class="text">HTML5</text>
+  <rect x="730" y="320" width="70" height="28" class="badge" /><text x="748" y="338" class="text">CSS3</text>
+  <rect x="808" y="320" width="65" height="28" class="badge" /><text x="826" y="338" class="text">C</text>
+
+  <text x="647" y="378" class="subhead">Tools &amp; Platforms</text>
+  <rect x="647" y="388" width="65" height="28" class="badge" /><text x="668" y="406" class="text">Git</text>
+  <rect x="720" y="388" width="80" height="28" class="badge" /><text x="738" y="406" class="text">GitHub</text>
+  <rect x="808" y="388" width="85" height="28" class="badge" /><text x="824" y="406" class="text">VS Code</text>
+  <rect x="647" y="424" width="95" height="28" class="badge" /><text x="663" y="442" class="text">AI Agents</text>
+  <rect x="750" y="424" width="80" height="28" class="badge" /><text x="768" y="442" class="text">Linux</text>
+
+  <text x="647" y="482" class="subhead">Core CS Concepts</text>
+  <text x="647" y="505" class="text">▸ Data Structures &amp; Algorithms</text>
+  <text x="647" y="526" class="text">▸ Object-Oriented Programming (OOP)</text>
+  <text x="647" y="547" class="text">▸ Trees, Graphs &amp; Hashing</text>
+  <text x="647" y="568" class="text">▸ Digital &amp; Applied Electronics</text>
+  <text x="647" y="589" class="text">▸ API Integration &amp; Automation</text>
+
+  
+  <rect x="625" y="619" width="355" height="181" class="card" />
+  <text x="647" y="648" class="heading">📊  CODING FOCUS</text>
+
+  <text x="647" y="678" class="text">Python &amp; AI Automation</text>
+  <rect x="647" y="686" width="310" height="8" fill="#30363d" rx="4" />
+  <rect x="647" y="686" width="265" height="8" fill="#2f81f7" rx="4" />
+
+  <text x="647" y="718" class="text">C++ &amp; Data Structures</text>
+  <rect x="647" y="726" width="310" height="8" fill="#30363d" rx="4" />
+  <rect x="647" y="726" width="235" height="8" fill="#3fb950" rx="4" />
+
+  <text x="647" y="758" class="text">Web Dev (HTML / CSS / JS)</text>
+  <rect x="647" y="766" width="310" height="8" fill="#30363d" rx="4" />
+  <rect x="647" y="766" width="215" height="8" fill="#a371f7" rx="4" />
+</svg>
